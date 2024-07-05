@@ -1,4 +1,6 @@
 
+import utils.transport
+import utils.session
 import requests
 import pandas as pd
 import plotly.graph_objects as go
@@ -65,7 +67,6 @@ def parse_period(period_str):
         total_days += int(num) * period_map[unit]
     
     return total_days
-https://github.com/SolutionPr/python-demo
 
 # Function to handle user queries
 def handle_query(api_key, question, ticker="AAPL"):
